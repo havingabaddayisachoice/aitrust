@@ -1,0 +1,2 @@
+agent_id,agent_name,owner_name,owner_team,business_owner,risk_class,business_purpose,data_domains,allowed_tools,external_actions_allowed,approval_requirement,prod_access,secrets_scope,logging_enabled,anomaly_monitoring_enabled,kill_switch_enabled,last_risk_review,next_risk_review,status,notes
+agt-001,Example Agent,Alice Smith,Engineering,Bob Lee,L2,Customer support response drafting,"internal_docs;ticket_metadata","kb_search;ticket_update",yes,Named approver required,no,scoped-token,yes,yes,yes,2026-02-22,2026-05-22,active,Replace with real workflow data
